@@ -16,58 +16,58 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 
 - `<html lang="id"`
 
-  merupakan tag pembuka yang menandai sebuah html. atribut lang menjelaskan bahasa apa yang ditampilkan pada konten.
+  Merupakan tag pembuka yang menandai sebuah html. atribut lang menjelaskan bahasa apa yang ditampilkan pada konten.
 
 ### Head
 
 - `<meta name="description" ... />`
 
-  merupakan tag yang menjelaskan garis besar dari halaman tersebut.
+  Merupakan tag yang menjelaskan garis besar dari halaman tersebut.
 
 - `<meta charset="UTF-8" />`
 
-  merupakan tag untuk menandai set karakter yang digunakan di halaman tersebut.
+  Merupakan tag untuk menandai set karakter yang digunakan di halaman tersebut.
 
 - `<meta name="viewport" ... />`
 
-  merupakan tag untuk mempersiapkan halaman HTML yang responsif berdasarkan ukuran layar.
+  Merupakan tag untuk mempersiapkan halaman HTML yang responsif berdasarkan ukuran layar.
 
 - `<title></title>`
 
-  merupakan tag yang akan menampilkan teks pada tab browser saat halaman diakses.
+  Merupakan tag yang akan menampilkan teks pada tab browser saat halaman diakses.
 
 ### Body
 
 - `<table></table>`
 
-  merupakan tag untuk membuat sebuah table.
+  Merupakan tag untuk membuat sebuah table.
 
 - `<tbody></tbody>`
 
-  merupakan tag yang menandai konten dari sebuah table.
+  Merupakan tag yang menandai konten dari sebuah table.
 
 - `<tr></tr>`
 
-  merupakan tag yang menandai dibuatnya sebuah row.
+  Merupakan tag yang menandai dibuatnya sebuah row.
 
 - `<td></td>`
 
-  merupakan tag untuk membuat data baru dalam bentuk column.
+  Merupakan tag untuk membuat data baru dalam bentuk column.
 
 ## Attribute
 
 - `border=""`
 
-  atribute milik `table` untuk memberikan garis tepi pada table.
+  Atribute milik `table` untuk memberikan garis tepi pada table.
 
 - `width=""`
 
-  atribute milik `table` untuk menentukan lebar dari table yang dibuat.
+  Atribute milik `table` untuk menentukan lebar dari table yang dibuat.
 
 - `height=""`
 
-  atribute milik `table` untuk menentukan tinggi dari table yang dibuat.
+  Atribute milik `table` untuk menentukan tinggi dari table yang dibuat.
 
 - `bgcolor=""`
 
-  atribute milik `td` untuk memberikan warna pada cell tersebut.
+  Atribute milik `td` untuk memberikan warna pada cell tersebut.
